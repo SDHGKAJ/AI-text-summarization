@@ -1,0 +1,4 @@
+﻿Machine learning enables computers to learn from data without being explicitly programmed.
+It provides systems the ability to automatically learn and improve from experience.
+Deep learning and neural networks are subsets of machine learning.
+These technologies power modern AI applications like image recognition and natural language processing.

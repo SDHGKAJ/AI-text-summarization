@@ -1,0 +1,3 @@
+pytest>=6.0
+# Optional for ML summarization (install only if you want transformer-based summaries)
+# transformers>=4.0.0
